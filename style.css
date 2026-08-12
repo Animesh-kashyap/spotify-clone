@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:arial,sans-serif;
+}
+
+body{
+    background:#121212;
+    color:white;
+}
+
+.container{
+    width:250px;
+    background:black;
+    padding:0;
+}
+
+.sidebar{
+    width:250px;
+    background:black;
+    padding:20px;
+}
+
+.sidebar h2{
+    color:#1DB954;
+    margin-bottom:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin:20px 0;
+    cursor:pointer;
+}
+
+.main{
+    flex:1;
+    padding:30px;
+}
+
+.song-card{
+    background:#181818;
+    padding:15px;
+    border-radius:10px;
+    width:220px;
+}
+
+.song card img{
+    width:100%
+    border-radius10px;
+}
+.song card h3{
+    margin:10px 0;
+}
+
+.play-btn{
+    background:#1DB954;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    border-radius:20px;
+}
